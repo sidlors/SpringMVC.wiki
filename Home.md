@@ -10,14 +10,14 @@ La pieza central de Spring MVC es un componente llamado el "DispatcherServlet", 
 
 Las interfaces más importantes definidas por Spring MVC son:
 
-* Controller: Se encuentra entre el Modelo y la Vista, maneja las peticiones que entran y redirige a las respuestas apropiadas. Estos serán los componentes que estaremos programando para manejar las peticiones.
-* HandlerAdapter: Es quien realiza en realidad la invocación del manejador de la petición (el DispatcherServlet delega esa tarea a este componente), esto incluye inyectar los parámetros adecuados usando reflexión.
-* HandlerInterceptor: Intercepta las peticiones de entrada. Es comparable, pero no igual, a los filtros en el API de Servlets.
-* HandlerMapping: Selecciona objetos que manejan las peticiones de entrada basado en cualquier atributo o condición interna o externa a esos atributos.
-* LocaleResolver: Resuelve y opcionalmente guarda el Locale de un usuario individual.
-* MultipartResolver: Facilita trabajar con la carga de archivos, envolviendo las peticiones de entrada.
-* View: Responsable de regresar una respuesta al cliente. Algunas peticiones pueden ir directo a la vista sin pasar por el modelo.
-* ViewResolver: Selecciona una vista basado en un nombre lógico para la vista.
+* __Controller:__ Se encuentra entre el Modelo y la Vista, maneja las peticiones que entran y redirige a las respuestas apropiadas. Estos serán los componentes que estaremos programando para manejar las peticiones.
+* __HandlerAdapter:__ Es quien realiza en realidad la invocación del manejador de la petición (el DispatcherServlet delega esa tarea a este componente), esto incluye inyectar los parámetros adecuados usando reflexión.
+* __HandlerInterceptor:__ Intercepta las peticiones de entrada. Es comparable, pero no igual, a los filtros en el API de Servlets.
+* __HandlerMapping:__ Selecciona objetos que manejan las peticiones de entrada basado en cualquier atributo o condición interna o externa a esos atributos.
+* __LocaleResolver:__ Resuelve y opcionalmente guarda el Locale de un usuario individual.
+* __MultipartResolver:__ Facilita trabajar con la carga de archivos, envolviendo las peticiones de entrada.
+* __View:__ Responsable de regresar una respuesta al cliente. Algunas peticiones pueden ir directo a la vista sin pasar por el modelo.
+* __ViewResolver:__ Selecciona una vista basado en un nombre lógico para la vista.
 
 
 Cada una de las interfaces anteriores tiene una responsabilidad importante dentro del framework, y la abstracción ofrecida por estas interfaces permite tener variaciones en sus implementaciones. Obviamente Spring MVC contiene implementaciones de casi todas estas interfaces (digo casi todas porque nosotros debemos construir nuestros propios Controllers), las cuales están construidas sobre el API de Servlets. Sin embargo, los desarrolladores somos libres de escribir nuestras propias implementaciones.
